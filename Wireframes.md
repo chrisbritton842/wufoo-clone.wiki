@@ -19,6 +19,9 @@
 
 ### If an authenticated user has already created a form, they will be directed to the above page. A table head showing the column names: "Name", "Date Created", and "Number of Entries" will be displayed at top. Search will initially be omitted. The listed forms will be displayed with their title, date, and number of entries. Clicking on a listed form returns to the form creation page with their form populated. A navbar will be displayed at top with the logo at left and a dropdown for the username with a menu including only "Logout".
 
+<img width="1271" alt="Screen Shot 2022-04-12 at 11 03 20 AM" src="https://user-images.githubusercontent.com/81934894/163025620-1ebbc64f-d80b-474a-8ca5-104bada129f7.png">
+
+### When the share button is clicked on the form creation page, the user will be given a url to share with others that will display their form.
 
 
 
