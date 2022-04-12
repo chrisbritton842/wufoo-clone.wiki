@@ -15,6 +15,7 @@
 | Column Name | Datatype | Details |
 |-------------|----------|---------|
 | id | integer | primary key |
+| form_url | string | |
 | title | string | |
 | field_type | json | not null |
 | field_labels | json | |
